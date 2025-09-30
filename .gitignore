@@ -1,0 +1,17 @@
+# Entorno de Anaconda (¡nunca subir esto!)
+sentiment_analysis/
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+
+# Archivos de Jupyter Notebook
+.ipynb_checkpoints/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# El dataset (si es muy grande). Es mejor explicar en el README
+# de dónde descargarlo que subir un archivo de cientos de MB.
+*.csv
